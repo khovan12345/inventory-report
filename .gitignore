@@ -1,0 +1,11 @@
+# Python cache and virtualenv
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+
+# Node.js dependencies and build output
+inventory-frontend/node_modules/
+inventory-frontend/dist/
+
+# Sensitive credentials
+backend/service_account.json
